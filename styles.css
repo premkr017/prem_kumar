@@ -209,7 +209,8 @@
     .reveal.visible { opacity: 1; transform: translateY(0); }
 
     @media (max-width: 900px) {
-      .nav-links { gap: 15px; }
+      .nav-links { gap: 12px; }
+      .nav-contact { display: none; }
       .hero-grid { gap: 36px; }
       .skills-grid, .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .about-grid { grid-template-columns: 1fr; }
