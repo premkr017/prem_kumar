@@ -4,307 +4,35 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8fafc">
-  <meta name="description" content="Prem Kumar — Central Bank of India Apprentice, IT Support Specialist, and Web Developer from Bihar, India.">
+  <meta name="description" content="Prem Kumar ? Central Bank of India Apprentice, IT Support Specialist, and Web Developer from Bihar, India.">
   <title>Prem Kumar | Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <style>
-    :root {
-      color-scheme: light;
-      --navy: #0f172a;
-      --blue: #2563eb;
-      --blue-hover: #1d4ed8;
-      --button-text: #ffffff;
-      --text: #334155;
-      --muted: #64748b;
-      --surface: #ffffff;
-      --page: #f8fafc;
-      --soft: #f1f5f9;
-      --border: #e2e8f0;
-      --tint: #eff6ff;
-      --shadow: 0 18px 48px rgba(15, 23, 42, .08);
-      --radius: 20px;
-    }
-
-    html[data-theme="dark"] {
-      color-scheme: dark;
-      --navy: #f1f5f9;
-      --blue: #60a5fa;
-      --blue-hover: #93c5fd;
-      --button-text: #0b1220;
-      --text: #cbd5e1;
-      --muted: #94a3b8;
-      --surface: #111c31;
-      --page: #0b1220;
-      --soft: #172338;
-      --border: #26354d;
-      --tint: #142744;
-      --shadow: 0 18px 48px rgba(0, 0, 0, .22);
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
-    body {
-      margin: 0;
-      background: var(--page);
-      color: var(--text);
-      font-family: "Inter", sans-serif;
-      line-height: 1.65;
-      transition: background-color .25s ease, color .25s ease;
-    }
-    a { color: inherit; text-decoration: none; }
-    button, input, textarea { font: inherit; }
-    button, a { -webkit-tap-highlight-color: transparent; }
-    img { display: block; max-width: 100%; }
-    :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
-    ::selection { background: var(--blue); color: #fff; }
-    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
-    .section { padding: 88px 0; }
-    .section-soft { background: var(--soft); }
-    .topbar {
-      position: sticky;
-      z-index: 20;
-      top: 0;
-      border-bottom: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
-      background: color-mix(in srgb, var(--page) 84%, transparent);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { display: inline-flex; align-items: center; gap: 11px; color: var(--navy); font-family: "Plus Jakarta Sans", sans-serif; font-size: 15px; font-weight: 800; letter-spacing: -.04em; }
-    .brand-mark { display: grid; width: 38px; height: 38px; place-items: center; border-radius: 12px; background: var(--blue); color: var(--button-text); font-size: 13px; }
-    .nav-links { display: flex; align-items: center; gap: 25px; color: var(--muted); font-size: 12px; font-weight: 650; }
-    .nav-links a, .footer a { transition: color .18s ease; }
-    .nav-links a:hover, .footer a:hover { color: var(--blue); }
-    .nav-actions { display: flex; align-items: center; gap: 10px; }
-    .theme-toggle, .menu-toggle {
-      display: grid; width: 40px; height: 40px; place-items: center;
-      border: 1px solid var(--border); border-radius: 50%; background: var(--surface);
-      color: var(--navy); cursor: pointer; transition: background .2s ease, transform .2s ease;
-    }
-    .theme-toggle:hover, .menu-toggle:hover { transform: translateY(-2px); background: var(--soft); }
-    .menu-toggle { display: none; }
-    .button {
-      display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 9px;
-      padding: 0 19px; border: 1px solid transparent; border-radius: 11px;
-      background: var(--blue); color: var(--button-text); font-size: 12px; font-weight: 750;
-      cursor: pointer; transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
-    }
-    .button:hover { transform: translateY(-2px); background: var(--blue-hover); box-shadow: 0 10px 24px rgba(37, 99, 235, .2); }
-    .button-outline { border-color: var(--border); background: var(--surface); color: var(--navy); }
-    .button-outline:hover { background: var(--soft); box-shadow: none; }
-    .button-small { min-height: 40px; padding-inline: 15px; }
-    .hero { padding: 78px 0 82px; overflow: hidden; }
-    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(300px, .9fr); align-items: center; gap: clamp(42px, 7vw, 88px); }
-    .eyebrow, .section-kicker { margin: 0 0 13px; color: var(--blue); font-size: 10px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
-    .eyebrow { display: inline-flex; align-items: center; gap: 9px; padding: 7px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); letter-spacing: .08em; }
-    .eyebrow i { font-size: 10px; }
-    h1, h2, h3 { margin-top: 0; color: var(--navy); font-family: "Plus Jakarta Sans", sans-serif; }
-    h1 { max-width: 670px; margin-bottom: 18px; font-size: clamp(42px, 6vw, 68px); line-height: 1.08; letter-spacing: -.065em; }
-    h1 span { color: var(--blue); }
-    .hero-roles { margin: 0; color: var(--navy); font-size: clamp(14px, 1.7vw, 17px); font-weight: 700; }
-    .hero-copy { max-width: 620px; margin: 17px 0 0; color: var(--muted); font-size: 14px; line-height: 1.85; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 26px; }
-    .hero-location { display: flex; align-items: center; gap: 8px; margin-top: 23px; color: var(--muted); font-size: 12px; }
-    .hero-location i { color: var(--blue); }
-    .portrait-wrap { position: relative; width: min(100%, 430px); justify-self: center; padding: 15px; }
-    .portrait-glow { position: absolute; inset: 12% 9%; border-radius: 50%; background: rgba(37, 99, 235, .11); filter: blur(45px); }
-    .portrait {
-      position: relative; width: 100%; height: auto; aspect-ratio: 1165 / 1350; object-fit: cover; object-position: top center;
-      border: 8px solid var(--surface); border-radius: 44% 44% 28px 28px;
-      background: var(--soft); box-shadow: var(--shadow);
-    }
-    .portrait-note {
-      position: absolute; right: -7px; bottom: 36px; display: flex; align-items: center; gap: 11px;
-      padding: 13px 16px; border: 1px solid var(--border); border-radius: 14px;
-      background: var(--surface); box-shadow: var(--shadow);
-    }
-    .portrait-note i { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 10px; background: var(--tint); color: var(--blue); }
-    .portrait-note strong, .portrait-note span { display: block; }
-    .portrait-note strong { color: var(--navy); font-size: 11px; }
-    .portrait-note span { color: var(--muted); font-size: 10px; }
-    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 28px; margin-bottom: 32px; }
-    .section-heading h2 { margin: 0; font-size: clamp(29px, 4vw, 42px); line-height: 1.16; letter-spacing: -.05em; }
-    .section-intro { max-width: 470px; margin: 0; color: var(--muted); font-size: 13px; }
-    .about-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 22px; }
-    .about-card, .stat-card, .timeline-card, .skill-card, .cert-card, .education-card, .extra-card, .contact-card, .contact-form {
-      border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface);
-    }
-    .about-card { display: flex; flex-direction: column; justify-content: center; padding: 30px; background: var(--navy); color: var(--page); }
-    .about-card h3 { margin: 0 0 10px; color: inherit; font-size: 20px; }
-    .about-card p { margin: 0; color: color-mix(in srgb, var(--page) 75%, transparent); font-size: 13px; line-height: 1.85; }
-    .about-card .typing { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; color: #bfdbfe; font-size: 11px; font-weight: 700; }
-    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    .stat-card { display: flex; min-height: 158px; flex-direction: column; justify-content: center; padding: 19px; }
-    .stat-card i { margin-bottom: 16px; color: var(--blue); font-size: 18px; }
-    .stat-card strong { color: var(--navy); font-family: "Plus Jakarta Sans", sans-serif; font-size: 20px; line-height: 1.2; }
-    .stat-card span { margin-top: 7px; color: var(--muted); font-size: 10px; line-height: 1.55; }
-    .timeline { position: relative; display: grid; gap: 17px; }
-    .timeline::before { position: absolute; top: 20px; bottom: 20px; left: 165px; width: 1px; background: var(--border); content: ""; }
-    .timeline-card { position: relative; display: grid; grid-template-columns: 145px 1fr; gap: 42px; padding: 25px 28px; }
-    .timeline-card::before { position: absolute; top: 31px; left: 159px; width: 11px; height: 11px; border: 3px solid var(--surface); border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 1px var(--blue); content: ""; }
-    .timeline-date { color: var(--blue); font-size: 10px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
-    .timeline-card h3 { margin: 0 0 4px; font-size: 17px; }
-    .company { margin: 0; color: var(--muted); font-size: 11px; }
-    .timeline-card p:not(.company) { margin: 13px 0 0; color: var(--text); font-size: 12px; line-height: 1.8; }
-    .skills-filter, .cert-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
-    .filter-button { padding: 8px 14px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--muted); font-size: 10px; font-weight: 700; cursor: pointer; transition: color .18s ease, background .18s ease, border-color .18s ease; }
-    .filter-button[aria-pressed="true"] { border-color: var(--blue); background: var(--blue); color: var(--button-text); }
-    .skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-    .skill-card { padding: 21px; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
-    .skill-card:hover, .cert-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--blue) 40%, var(--border)); box-shadow: var(--shadow); }
-    .skill-card[hidden], .cert-card[hidden] { display: none; }
-    .skill-title { display: flex; align-items: center; gap: 11px; margin-bottom: 16px; }
-    .skill-icon { display: grid; width: 37px; height: 37px; flex: 0 0 auto; place-items: center; border-radius: 11px; background: var(--tint); color: var(--blue); }
-    .skill-title h3 { margin: 0; font-size: 13px; }
-    .badges { display: flex; flex-wrap: wrap; gap: 7px; }
-    .badge { padding: 5px 9px; border: 1px solid var(--border); border-radius: 7px; background: var(--page); color: var(--text); font-size: 9px; font-weight: 600; }
-    .certifications-section { background: var(--navy); color: var(--page); }
-    .certifications-section h2 { color: var(--page); }
-    .certifications-section .section-kicker { color: #93c5fd; }
-    .certifications-section .section-intro { color: color-mix(in srgb, var(--page) 70%, transparent); }
-    .certifications-section .filter-button { border-color: color-mix(in srgb, var(--page) 22%, transparent); background: transparent; color: color-mix(in srgb, var(--page) 78%, transparent); }
-    .certifications-section .filter-button[aria-pressed="true"] { border-color: #3b82f6; background: #2563eb; color: #fff; }
-    .cert-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-    .cert-card { min-height: 145px; padding: 19px; border-color: color-mix(in srgb, var(--page) 16%, transparent); background: color-mix(in srgb, var(--page) 7%, transparent); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
-    .cert-card:hover { border-color: rgba(147, 197, 253, .65); }
-    .cert-type { display: block; margin-bottom: 9px; color: #93c5fd; font-size: 9px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
-    .cert-card h3 { margin: 0; color: var(--page); font-size: 12px; line-height: 1.55; }
-    .cert-card p { margin: 7px 0 0; color: color-mix(in srgb, var(--page) 70%, transparent); font-size: 10px; }
-    .education-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 18px; }
-    .education-card, .extra-card { overflow: hidden; }
-    .education-card h3, .extra-card h3 { margin: 0; padding: 21px 22px; font-size: 15px; }
-    .table-wrap { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; text-align: left; }
-    th, td { padding: 13px 16px; border-top: 1px solid var(--border); white-space: nowrap; }
-    th { color: var(--muted); font-size: 9px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-    td { color: var(--text); font-size: 11px; }
-    td:first-child { color: var(--navy); font-weight: 700; }
-    .extra-list { display: grid; gap: 10px; padding: 0 20px 20px; }
-    .extra-item { padding: 14px; border-radius: 12px; background: var(--soft); }
-    .extra-item strong { display: block; color: var(--navy); font-size: 11px; }
-    .extra-item span { display: block; margin-top: 4px; color: var(--muted); font-size: 10px; }
-    .contact-section { padding-bottom: 68px; }
-    .contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 22px; align-items: start; }
-    .contact-info h2 { margin: 0 0 12px; font-size: clamp(29px, 4vw, 40px); line-height: 1.15; letter-spacing: -.05em; }
-    .contact-info > p:not(.section-kicker) { margin: 0 0 23px; color: var(--muted); font-size: 12px; }
-    .contact-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .contact-card { display: flex; min-height: 83px; align-items: flex-start; gap: 11px; padding: 14px; transition: border-color .18s ease, transform .18s ease; }
-    a.contact-card:hover { transform: translateY(-2px); border-color: var(--blue); }
-    .contact-card i { display: grid; width: 32px; height: 32px; flex: 0 0 auto; place-items: center; border-radius: 9px; background: var(--tint); color: var(--blue); font-size: 12px; }
-    .contact-card small, .contact-card strong { display: block; }
-    .contact-card small { color: var(--muted); font-size: 9px; }
-    .contact-card strong { margin-top: 4px; overflow-wrap: anywhere; color: var(--navy); font-size: 10px; line-height: 1.5; }
-    .contact-form { display: grid; gap: 13px; padding: 24px; }
-    .contact-form h3 { margin: 0 0 2px; font-size: 17px; }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .field { display: grid; gap: 6px; }
-    .field label { color: var(--navy); font-size: 10px; font-weight: 700; }
-    .field input, .field textarea {
-      width: 100%; border: 1px solid var(--border); border-radius: 9px; outline: none;
-      background: var(--page); color: var(--text); font-size: 11px; transition: border-color .18s ease, box-shadow .18s ease;
-    }
-    .field input { min-height: 42px; padding: 0 12px; }
-    .field textarea { min-height: 112px; padding: 11px 12px; resize: vertical; }
-    .field input:focus, .field textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px color-mix(in srgb, var(--blue) 14%, transparent); }
-    .form-note { margin: -3px 0 0; color: var(--muted); font-size: 9px; }
-    .contact-form .button { justify-self: start; }
-    .footer { padding: 22px 0 28px; border-top: 1px solid var(--border); color: var(--muted); font-size: 10px; }
-    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .footer strong { color: var(--navy); }
-    .footer-links { display: flex; align-items: center; gap: 17px; }
-    .footer-links a { display: inline-flex; align-items: center; gap: 6px; }
-    .toast { position: fixed; z-index: 50; right: 22px; bottom: 22px; max-width: min(390px, calc(100% - 44px)); padding: 14px 18px; transform: translateY(18px); border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--navy); box-shadow: var(--shadow); font-size: 12px; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; }
-    .toast.show { transform: translateY(0); opacity: 1; }
-    .reveal { opacity: 0; transform: translateY(16px); transition: opacity .55s ease, transform .55s ease; }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-
-    @media (max-width: 900px) {
-      .nav-links { gap: 15px; }
-      .hero-grid { gap: 36px; }
-      .skills-grid, .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .about-grid { grid-template-columns: 1fr; }
-      .timeline::before { left: 145px; }
-      .timeline-card { grid-template-columns: 125px 1fr; gap: 40px; }
-      .timeline-card::before { left: 139px; }
-    }
-    @media (max-width: 680px) {
-      html { scroll-padding-top: 75px; }
-      .wrap { width: min(100% - 34px, 520px); }
-      .section { padding: 65px 0; }
-      .nav { min-height: 66px; }
-      .nav-actions { margin-left: auto; }
-      .menu-toggle { display: grid; }
-      .nav-links {
-        position: absolute; top: 65px; left: 0; right: 0; display: none; align-items: stretch;
-        gap: 0; padding: 8px 18px 15px; border-bottom: 1px solid var(--border); background: var(--page);
-      }
-      .nav-links.open { display: flex; flex-direction: column; }
-      .nav-links a { padding: 11px 7px; }
-      .nav-contact { display: none; }
-      .hero { padding: 52px 0 62px; }
-      .hero-grid { grid-template-columns: 1fr; gap: 34px; }
-      h1 { font-size: clamp(42px, 12vw, 61px); }
-      .hero-copy { font-size: 13px; }
-      .portrait-wrap { width: min(90%, 340px); }
-      .portrait-note { right: -16px; bottom: 24px; }
-      .section-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
-      .stats-grid { grid-template-columns: 1fr; }
-      .stat-card { min-height: 0; display: grid; grid-template-columns: 35px 1fr; column-gap: 10px; align-items: center; padding: 15px; }
-      .stat-card i { grid-row: span 2; margin: 0; }
-      .stat-card strong { font-size: 16px; }
-      .stat-card span { margin-top: 3px; }
-      .timeline { gap: 12px; }
-      .timeline::before { left: 6px; }
-      .timeline-card { grid-template-columns: 1fr; gap: 9px; padding: 20px 20px 20px 27px; }
-      .timeline-card::before { top: 24px; left: 0; }
-      .skills-grid, .cert-grid { grid-template-columns: 1fr; }
-      .education-grid, .contact-grid { grid-template-columns: 1fr; }
-      .contact-grid { gap: 24px; }
-      .contact-cards { grid-template-columns: 1fr 1fr; }
-      .footer-inner { align-items: flex-start; flex-direction: column; gap: 10px; }
-    }
-    @media (max-width: 390px) {
-      .wrap { width: calc(100% - 28px); }
-      .brand { gap: 8px; font-size: 13px; }
-      .brand-mark { width: 34px; height: 34px; }
-      .hero-actions .button { flex: 1 1 100%; }
-      .contact-cards, .form-row { grid-template-columns: 1fr; }
-      .portrait-note { right: -8px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
-      .reveal { opacity: 1; transform: none; }
-    }
-    @media print {
-      .topbar, .hero-actions, .skills-filter, .cert-filters, .contact-form, .footer-links, .toast { display: none !important; }
-      body, .section-soft, .certifications-section { background: #fff !important; color: #334155 !important; }
-      .reveal { opacity: 1; transform: none; }
-      .section { padding: 28px 0; }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="topbar">
     <nav class="nav wrap" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Prem Kumar home"><span class="brand-mark">PK</span><span>Prem Kumar</span></a>
+      <a class="brand" href="index.html" aria-label="Prem Kumar home"><span class="brand-mark">PK</span><span>Prem Kumar</span></a>
       <div class="nav-links" id="nav-links">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#certifications">Certifications</a>
-        <a href="#education">Education</a>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="education.html">Education</a>
+        <a href="contact.html">Contact</a>
       </div>
       <div class="nav-actions">
         <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle color theme"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
-        <a class="button button-small nav-contact" href="#contact">Contact me <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <a class="button button-small nav-contact" href="contact.html">Contact me <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
         <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
       </div>
     </nav>
   </header>
-
   <main>
     <section class="hero" id="home">
       <div class="hero-grid wrap">
@@ -314,9 +42,9 @@
           <p class="hero-roles">Banking Office Assistant | IT Support Specialist | Web Developer</p>
           <p class="hero-copy">Graduate and Central Bank of India Apprentice with 5 years of hands-on Cyber Café &amp; IT operations experience, bridging banking efficiency with modern web development and cybersecurity fundamentals.</p>
           <div class="hero-actions">
-            <a class="button" href="#experience">View Experience <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+            <a class="button" href="experience.html">View Experience <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
             <a class="button button-outline" href="Prem_Kumar%202%20.pdf" download="Prem_Kumar_Resume.pdf">Download Resume <i class="fa-solid fa-download" aria-hidden="true"></i></a>
-            <a class="button button-outline" href="#contact">Contact Me</a>
+            <a class="button button-outline" href="contact.html">Contact Me</a>
           </div>
           <p class="hero-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ramgarhwa, East Champaran, Bihar · 845433</p>
         </div>
@@ -327,164 +55,10 @@
         </div>
       </div>
     </section>
-
-    <section class="section section-soft" id="about">
-      <div class="wrap">
-        <div class="section-heading reveal">
-          <div><p class="section-kicker">About &amp; highlights</p><h2>Practical experience.<br>People-first mindset.</h2></div>
-          <p class="section-intro">A quick learner with a problem-solving mindset, customer-facing experience, and a growing toolkit across banking, office administration, and IT support.</p>
-        </div>
-        <div class="about-grid reveal">
-          <article class="about-card">
-            <h3>Ready to make work easier.</h3>
-            <p>From supporting customers at a Cyber Café to learning banking operations, I focus on making everyday tasks smoother, clearer, and more reliable.</p>
-            <span class="typing"><i class="fa-solid fa-keyboard" aria-hidden="true"></i> Typing: English 30 WPM · Hindi 25 WPM</span>
-          </article>
-          <div class="stats-grid">
-            <article class="stat-card"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i><strong>5+ Years</strong><span>IT &amp; Cyber Café Operations</span></article>
-            <article class="stat-card"><i class="fa-solid fa-building-columns" aria-hidden="true"></i><strong>Banking Apprentice</strong><span>Central Bank of India</span></article>
-            <article class="stat-card"><i class="fa-solid fa-award" aria-hidden="true"></i><strong>12+ Certifications</strong><span>Tech, Cybersecurity &amp; Finance</span></article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="experience">
-      <div class="wrap">
-        <div class="section-heading reveal">
-          <div><p class="section-kicker">Work experience</p><h2>Experience built<br>on real-world work.</h2></div>
-          <p class="section-intro">Five years of practical customer service and IT operations, alongside hands-on learning in banking procedures and office operations.</p>
-        </div>
-        <div class="timeline">
-          <article class="timeline-card reveal">
-            <div><span class="timeline-date">Aug 2026 – Present</span></div>
-            <div><h3>Apprentice</h3><p class="company">Central Bank of India · Banking</p><p>Practical experience in core banking operations, office procedures, financial documentation, customer handling, and team collaboration.</p></div>
-          </article>
-          <article class="timeline-card reveal">
-            <div><span class="timeline-date">5 Years Experience</span></div>
-            <div><h3>Computer Operator</h3><p class="company">Cyber Café · Customer service &amp; IT support</p><p>Managed daily computer operations, online government and digital services, form filling, OS/software installation, hardware/software troubleshooting, graphic design, and Hindi/English documentation.</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-soft" id="skills">
-      <div class="wrap">
-        <div class="section-heading reveal">
-          <div><p class="section-kicker">Technical &amp; professional skills</p><h2>A practical toolkit<br>that keeps growing.</h2></div>
-          <p class="section-intro">Choose a category to explore the tools and capabilities I use across technology, banking, and day-to-day operations.</p>
-        </div>
-        <div class="skills-filter reveal" role="group" aria-label="Filter skills">
-          <button class="filter-button" type="button" data-skill-filter="all" aria-pressed="true">All skills</button>
-          <button class="filter-button" type="button" data-skill-filter="web" aria-pressed="false">Web development</button>
-          <button class="filter-button" type="button" data-skill-filter="it" aria-pressed="false">IT &amp; networking</button>
-          <button class="filter-button" type="button" data-skill-filter="office" aria-pressed="false">Banking &amp; office</button>
-          <button class="filter-button" type="button" data-skill-filter="programming" aria-pressed="false">Programming &amp; AI</button>
-          <button class="filter-button" type="button" data-skill-filter="design" aria-pressed="false">Graphic design</button>
-        </div>
-        <div class="skills-grid">
-          <article class="skill-card reveal" data-skill-category="web"><div class="skill-title"><span class="skill-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span><h3>Web Development</h3></div><div class="badges"><span class="badge">HTML5</span><span class="badge">CSS3</span><span class="badge">JavaScript (Basic)</span><span class="badge">PHP</span><span class="badge">Laravel 12</span><span class="badge">Google Sites</span></div></article>
-          <article class="skill-card reveal" data-skill-category="it"><div class="skill-title"><span class="skill-icon"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span><h3>IT Support &amp; Networking</h3></div><div class="badges"><span class="badge">OS Installation</span><span class="badge">Formatting</span><span class="badge">Troubleshooting</span><span class="badge">VMware</span><span class="badge">Kali Linux</span><span class="badge">Nmap</span><span class="badge">Wireshark (Basic)</span></div></article>
-          <article class="skill-card reveal" data-skill-category="office"><div class="skill-title"><span class="skill-icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span><h3>Banking &amp; Office</h3></div><div class="badges"><span class="badge">Banking Operations</span><span class="badge">MS Office</span><span class="badge">Tally ERP 9.0</span><span class="badge">File Management</span><span class="badge">English · 30 WPM</span><span class="badge">Hindi · 25 WPM</span></div></article>
-          <article class="skill-card reveal" data-skill-category="programming"><div class="skill-title"><span class="skill-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></span><h3>Programming &amp; AI Tools</h3></div><div class="badges"><span class="badge">Java (Basic)</span><span class="badge">Python (Basic)</span><span class="badge">ChatGPT</span><span class="badge">Gemini</span><span class="badge">Copilot</span><span class="badge">Meta AI</span></div></article>
-          <article class="skill-card reveal" data-skill-category="design"><div class="skill-title"><span class="skill-icon"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></span><h3>Graphic Design</h3></div><div class="badges"><span class="badge">Canva</span><span class="badge">Photoshop 7.0</span><span class="badge">PageMaker 7.0</span></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section certifications-section" id="certifications">
-      <div class="wrap">
-        <div class="section-heading reveal">
-          <div><p class="section-kicker">Certifications</p><h2>Always learning.<br>Always building.</h2></div>
-          <p class="section-intro">Job simulations and learning programs across technology, cybersecurity, AI, banking, and business.</p>
-        </div>
-        <div class="cert-filters reveal" role="group" aria-label="Filter certifications">
-          <button class="filter-button" type="button" data-cert-filter="all" aria-pressed="true">All</button>
-          <button class="filter-button" type="button" data-cert-filter="technology" aria-pressed="false">IT &amp; Cybersecurity</button>
-          <button class="filter-button" type="button" data-cert-filter="business" aria-pressed="false">Banking &amp; Business</button>
-        </div>
-        <div class="cert-grid">
-          <article class="cert-card reveal" data-cert-category="technology"><span class="cert-type">Technology · Forage</span><h3>Deloitte – Technology Job Simulation</h3><p>Deloitte · Forage</p></article>
-          <article class="cert-card reveal" data-cert-category="technology"><span class="cert-type">Data Analytics · Forage</span><h3>Deloitte – Data Analytics Job Simulation</h3><p>Deloitte · Forage</p></article>
-          <article class="cert-card reveal" data-cert-category="technology"><span class="cert-type">Cybersecurity · Forage</span><h3>Tata – Cybersecurity Analyst Job Simulation</h3><p>Tata · Forage</p></article>
-          <article class="cert-card reveal" data-cert-category="technology"><span class="cert-type">AI · Beginner</span><h3>Microsoft / Skill India (NCVET) – Unlocking AI for Everyone</h3><p>NSQF Level 2</p></article>
-          <article class="cert-card reveal" data-cert-category="technology"><span class="cert-type">Artificial Intelligence</span><h3>Claude Platform 101</h3><p>Anthropic</p></article>
-          <article class="cert-card reveal" data-cert-category="technology"><span class="cert-type">Programming</span><h3>Create Your First Python Program</h3><p>Coursera · UST</p></article>
-          <article class="cert-card reveal" data-cert-category="technology"><span class="cert-type">Cybersecurity</span><h3>IoT Security, Network Security, InfoSec &amp; IT Forensic Analyst</h3><p>Skill India / NASSCOM</p></article>
-          <article class="cert-card reveal" data-cert-category="technology"><span class="cert-type">Cybersecurity</span><h3>Cybersecurity (10 Hours)</h3><p>Skill India / Tech Mahindra Foundation</p></article>
-          <article class="cert-card reveal" data-cert-category="business"><span class="cert-type">Banking · Forage</span><h3>Investment Banking Job Simulation</h3><p>Bank of America · Forage</p></article>
-          <article class="cert-card reveal" data-cert-category="business"><span class="cert-type">Banking · Forage</span><h3>Financial Services &amp; Banking Job Simulation</h3><p>PNC Bank · Forage</p></article>
-          <article class="cert-card reveal" data-cert-category="business"><span class="cert-type">Finance</span><h3>Investment Risk Management</h3><p>Coursera</p></article>
-          <article class="cert-card reveal" data-cert-category="business"><span class="cert-type">Business</span><h3>Business Analysis &amp; Process Management</h3><p>Coursera</p></article>
-          <article class="cert-card reveal" data-cert-category="business"><span class="cert-type">Business</span><h3>Introduction to CRM with HubSpot</h3><p>Coursera</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="education">
-      <div class="wrap">
-        <div class="section-heading reveal">
-          <div><p class="section-kicker">Education &amp; qualifications</p><h2>A strong foundation<br>for what comes next.</h2></div>
-          <p class="section-intro">Academic education and additional computer training that support my work across banking and technology.</p>
-        </div>
-        <div class="education-grid reveal">
-          <article class="education-card">
-            <h3>Education</h3>
-            <div class="table-wrap">
-              <table>
-                <thead><tr><th>Qualification</th><th>Board / University</th><th>Year</th><th>Marks</th></tr></thead>
-                <tbody>
-                  <tr><td>Bachelor of Arts (B.A.)</td><td>BRABU, Muzaffarpur</td><td>2025</td><td>54.87%</td></tr>
-                  <tr><td>Intermediate (12th)</td><td>BSEB, Patna</td><td>2022</td><td>57.8%</td></tr>
-                  <tr><td>Matriculation (10th)</td><td>BSEB, Patna</td><td>2020</td><td>53%</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </article>
-          <article class="extra-card">
-            <h3>Additional qualifications</h3>
-            <div class="extra-list">
-              <div class="extra-item"><strong>ADCA (Advanced Diploma in Computer Applications)</strong><span>Ritt Computer Education Centre, Ramgarhwa · 2022<br>83.75% · Grade A</span></div>
-              <div class="extra-item"><strong>Kushal Yuva Program (KYP)</strong><span>Completed</span></div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-soft contact-section" id="contact">
-      <div class="wrap">
-        <div class="contact-grid">
-          <div class="contact-info reveal">
-            <p class="section-kicker">Contact</p>
-            <h2>Let’s talk about how I can contribute.</h2>
-            <p>Open to opportunities in banking, office administration, and IT support.</p>
-            <div class="contact-cards">
-              <a class="contact-card" href="tel:+917323078109"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><small>Phone</small><strong>+91 7323078109</strong></span></a>
-              <a class="contact-card" href="mailto:cbibankapprentice.co.in@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span><small>Email</small><strong>cbibankapprentice.co.in@gmail.com</strong></span></a>
-              <div class="contact-card"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span><small>Location</small><strong>Ramgarhwa, East Champaran, Bihar - 845433</strong></span></div>
-              <div class="contact-card"><i class="fa-solid fa-language" aria-hidden="true"></i><span><small>Languages</small><strong>Hindi, English, Bhojpuri</strong></span></div>
-            </div>
-          </div>
-          <form class="contact-form reveal" id="contact-form" novalidate>
-            <h3>Send a message</h3>
-            <div class="form-row">
-              <div class="field"><label for="contact-name">Your name</label><input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Name" required minlength="2"></div>
-              <div class="field"><label for="contact-email">Email address</label><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
-            </div>
-            <div class="field"><label for="contact-subject">Subject</label><input id="contact-subject" name="subject" type="text" placeholder="How can I help?" required minlength="3"></div>
-            <div class="field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" placeholder="Write your message..." required minlength="10"></textarea></div>
-            <p class="form-note">This demo validates your message in the browser. To send a message, use the email link above.</p>
-            <button class="button" type="submit">Validate message <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
-          </form>
-        </div>
-      </div>
-    </section>
   </main>
-
   <footer class="footer">
     <div class="footer-inner wrap">
-      <span>© <span id="year"></span> <strong>Prem Kumar</strong> · Banking · IT · Web Development</span>
+      <span>? <span id="year"></span> <strong>Prem Kumar</strong> ? Banking ? IT ? Web Development</span>
       <div class="footer-links">
         <a href="#" id="github-link" aria-label="GitHub profile placeholder"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
         <a href="mailto:cbibankapprentice.co.in@gmail.com">Email <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
@@ -492,119 +66,5 @@
     </div>
   </footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script>
-    const root = document.documentElement;
-    const themeButton = document.querySelector(".theme-toggle");
-    const menuButton = document.querySelector(".menu-toggle");
-    const navLinks = document.querySelector(".nav-links");
-    const toast = document.querySelector("#toast");
-    let toastTimer;
-
-    function showToast(message) {
-      toast.textContent = message;
-      toast.classList.add("show");
-      window.clearTimeout(toastTimer);
-      toastTimer = window.setTimeout(() => toast.classList.remove("show"), 3600);
-    }
-
-    function setTheme(theme) {
-      root.dataset.theme = theme;
-      const isDark = theme === "dark";
-      themeButton.innerHTML = `<i class="fa-solid ${isDark ? "fa-sun" : "fa-moon"}" aria-hidden="true"></i>`;
-      themeButton.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
-      document.querySelector('meta[name="theme-color"]').content = isDark ? "#0b1220" : "#f8fafc";
-    }
-
-    let savedTheme = null;
-    try {
-      savedTheme = localStorage.getItem("prem-portfolio-theme");
-    } catch (error) {
-      console.warn("Theme preference could not be loaded.", error);
-    }
-    setTheme(savedTheme === "dark" ? "dark" : "light");
-
-    themeButton.addEventListener("click", () => {
-      const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
-      setTheme(nextTheme);
-      try {
-        localStorage.setItem("prem-portfolio-theme", nextTheme);
-      } catch (error) {
-        console.warn("Theme preference could not be saved.", error);
-      }
-    });
-
-    menuButton.addEventListener("click", () => {
-      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-      menuButton.setAttribute("aria-expanded", String(!isOpen));
-      menuButton.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
-      menuButton.innerHTML = `<i class="fa-solid ${isOpen ? "fa-bars" : "fa-xmark"}" aria-hidden="true"></i>`;
-      navLinks.classList.toggle("open", !isOpen);
-    });
-
-    navLinks.addEventListener("click", (event) => {
-      if (event.target.closest("a")) {
-        navLinks.classList.remove("open");
-        menuButton.setAttribute("aria-expanded", "false");
-        menuButton.setAttribute("aria-label", "Open navigation menu");
-        menuButton.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
-      }
-    });
-
-    function setupFilter(buttonSelector, itemSelector, dataKey) {
-      const buttons = document.querySelectorAll(buttonSelector);
-      const items = document.querySelectorAll(itemSelector);
-      buttons.forEach((button) => {
-        button.addEventListener("click", () => {
-          const filter = button.dataset[dataKey];
-          buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
-          items.forEach((item) => {
-            item.hidden = filter !== "all" && item.dataset[dataKey.replace("Filter", "Category")] !== filter;
-          });
-        });
-      });
-    }
-
-    setupFilter(".skills-filter .filter-button", ".skill-card", "skillFilter");
-    setupFilter(".cert-filters .filter-button", ".cert-card", "certFilter");
-    document.querySelector("#year").textContent = new Date().getFullYear();
-
-    document.querySelector("#github-link").addEventListener("click", (event) => {
-      event.preventDefault();
-      showToast("GitHub profile link will be added soon.");
-    });
-
-    document.querySelector("#contact-form").addEventListener("submit", (event) => {
-      event.preventDefault();
-      const form = event.currentTarget;
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-      const email = form.elements.email.value.trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        form.elements.email.setCustomValidity("Enter a valid email address.");
-        form.elements.email.reportValidity();
-        form.elements.email.setCustomValidity("");
-        return;
-      }
-      showToast("Your message passed validation. Please use the email link to send it.");
-      form.reset();
-    });
-
-    if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      const observer = new IntersectionObserver((entries, currentObserver) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            currentObserver.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.1 });
-      document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
-    } else {
-      document.querySelectorAll(".reveal").forEach((element) => element.classList.add("visible"));
-    }
-  </script>
 </body>
 </html>
