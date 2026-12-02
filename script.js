@@ -2,6 +2,7 @@
   const root = document.documentElement;
   const themeButton = document.querySelector(".theme-toggle");
   const menuButton = document.querySelector(".menu-toggle");
+  const printButton = document.querySelector(".print-button");
   const navLinks = document.querySelector(".nav-links");
   const toast = document.querySelector("#toast");
   let toastTimer;
@@ -23,6 +24,10 @@
     }
     const themeColor = document.querySelector('meta[name="theme-color"]');
     if (themeColor) themeColor.content = isDark ? "#0b1220" : "#ffffff";
+  }
+
+  if (printButton) {
+    printButton.addEventListener("click", () => window.print());
   }
 
   let savedTheme = null;
