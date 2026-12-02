@@ -172,7 +172,7 @@
     .certifications-section .section-kicker { color: #93c5fd; }
     .certifications-section .section-intro { color: color-mix(in srgb, var(--page) 70%, transparent); }
     .certifications-section .filter-button { border-color: color-mix(in srgb, var(--page) 22%, transparent); background: transparent; color: color-mix(in srgb, var(--page) 78%, transparent); }
-    .certifications-section .filter-button[aria-pressed="true"] { border-color: #3b82f6; background: #2563eb; color: #fff; }
+    .certifications-section .filter-button[aria-pressed="true"] { border-color: #252a30; background: #252a30; color: #fff; }
     .cert-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
     .cert-card { min-height: 145px; padding: 19px; border-color: color-mix(in srgb, var(--page) 16%, transparent); background: color-mix(in srgb, var(--page) 7%, transparent); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
     .cert-card:hover { border-color: rgba(147, 197, 253, .65); }
@@ -405,7 +405,8 @@
     .education-detail h3 { margin: 0 0 2px; font-size: 1rem; font-weight: 600; }
     .education-detail p { margin: 0; color: #5a626a; font-size: .9rem; }
     .section-banner { width: min(100%, 900px); margin: 0 auto 18px; padding: 14px 40px; border-radius: 8px; background: #eceff3; text-align: center; }
-    .section-banner h2 { margin: 0; color: #1e242b; font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 600; }
+    .section-banner h2 { position: relative; z-index: 0; display: inline-block; margin: 0; color: #1e242b; font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 600; }
+    .section-banner h2::before { position: absolute; z-index: -1; top: -10px; left: -18px; width: 55px; height: 55px; border-radius: 50%; background: #d8ddf2; content: ""; }
     .section-banner h2 i { margin-right: 10px; }
     .experience-intro { margin-bottom: 20px; }
     .timeline { max-width: 900px; margin: 0 auto; gap: 0; }
@@ -520,4 +521,9 @@
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-snap-type: none; }
+    }
+    @media print {
+      .slide-section, .section, .hero, .page-hero { min-height: 0; padding: 24px 0; scroll-snap-align: none; }
+      .cert-grid { max-height: none; overflow: visible; }
+      .reveal { opacity: 1; transform: none; }
     }

@@ -22,7 +22,7 @@
       themeButton.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
     }
     const themeColor = document.querySelector('meta[name="theme-color"]');
-    if (themeColor) themeColor.content = isDark ? "#0b1220" : "#f8fafc";
+    if (themeColor) themeColor.content = isDark ? "#0b1220" : "#ffffff";
   }
 
   let savedTheme = null;
