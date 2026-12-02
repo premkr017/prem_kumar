@@ -934,6 +934,9 @@
         margin: 0 !important; padding: 0 !important; overflow: hidden !important;
         background: #f4f6f8 !important;
       }
+      body.portfolio-pdf-document #portfolio-pdf-home .home-pages {
+        display: none !important;
+      }
       body.portfolio-pdf-document .portfolio-pdf-section > .home-hero {
         background: linear-gradient(90deg, #D9DDE2 0%, #ECEEF1 45%, #FFFFFF 100%) !important;
       }
