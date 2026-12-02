@@ -565,7 +565,9 @@
         display: block !important; position: static !important; width: auto !important;
         max-width: none !important; margin: 0 !important; padding: 0 !important; overflow: visible !important;
       }
-      .print-content, .print-content * { color: #111 !important; box-shadow: none !important; text-shadow: none !important; }
+      .print-content:not(.portfolio-pdf-content), .print-content:not(.portfolio-pdf-content) * {
+        color: #111 !important; box-shadow: none !important; text-shadow: none !important;
+      }
       .print-content .section, .print-content .hero, .print-content .page-hero {
         display: block !important; min-height: 0 !important; height: auto !important; padding: 12pt 0 !important;
         overflow: visible !important; background: #fff !important; scroll-snap-align: none !important;
@@ -882,4 +884,187 @@
       .print-content .education-meta { break-inside: avoid; page-break-inside: avoid; }
       .print-content .employer-heading { break-inside: avoid; page-break-inside: avoid; }
       .print-content .employer-mark { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+
+    @media print {
+      body.portfolio-pdf-document,
+      body.portfolio-pdf-document * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      body.portfolio-pdf-document { min-width: 0 !important; background: #fff !important; }
+      body.portfolio-pdf-document .portfolio-pdf-content,
+      body.portfolio-pdf-document .portfolio-pdf-main {
+        display: block !important; position: static !important; width: 100% !important;
+        max-width: none !important; height: auto !important; margin: 0 !important;
+        padding: 0 !important; overflow: visible !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-cover,
+      body.portfolio-pdf-document .portfolio-pdf-toc,
+      body.portfolio-pdf-document .portfolio-pdf-section-heading,
+      body.portfolio-pdf-document .home-pages {
+        display: none !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section {
+        display: flex !important; position: relative !important; flex-direction: column !important;
+        justify-content: center !important; gap: .12in !important;
+        width: 100vw !important; height: 100vh !important; min-height: 0 !important;
+        max-width: none !important; max-height: 100vh !important;
+        margin: 0 !important; padding: .38in .48in !important;
+        border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
+        overflow: hidden !important; break-before: auto !important; page-break-before: auto !important;
+        break-after: page !important; page-break-after: always !important;
+        break-inside: avoid !important; page-break-inside: avoid !important;
+        background: #fff !important; color: #1e242b !important; page: auto;
+      }
+      body.portfolio-pdf-document #portfolio-pdf-contact {
+        break-after: auto !important; page-break-after: auto !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section > .hero,
+      body.portfolio-pdf-document .portfolio-pdf-section > .page-hero,
+      body.portfolio-pdf-document .portfolio-pdf-section > .qualification-page-section {
+        display: flex !important; flex: 1 1 auto !important; flex-direction: column !important;
+        justify-content: center !important; min-height: 0 !important; height: auto !important;
+        max-height: 100% !important; margin: 0 !important; padding: 0 !important;
+        overflow: hidden !important; background: #fff !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section > .section {
+        display: flex !important; flex: 1 1 auto !important; flex-direction: column !important;
+        justify-content: center !important; min-height: 0 !important; height: auto !important;
+        margin: 0 !important; padding: 0 !important; overflow: hidden !important;
+        background: #f4f6f8 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section > .home-hero {
+        background: linear-gradient(90deg, #D9DDE2 0%, #ECEEF1 45%, #FFFFFF 100%) !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .wrap {
+        width: 100% !important; max-width: none !important; margin: 0 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .home-hero .hero-grid {
+        display: grid !important; width: 100% !important; height: 100% !important;
+        min-height: 0 !important; grid-template-columns: 45% 55% !important;
+        align-items: stretch !important; gap: 0 !important; margin: 0 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .home-hero .portrait-wrap {
+        display: flex !important; width: 100% !important; height: 100% !important;
+        max-height: none !important; align-items: flex-end !important; justify-content: center !important;
+        padding: 0 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .home-hero .portrait {
+        width: 100% !important; height: 100% !important; max-height: 100% !important;
+        border: 0 !important; border-radius: 0 !important; background: transparent !important;
+        box-shadow: none !important; object-fit: contain !important; object-position: bottom center !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .home-hero .hero-content {
+        display: flex !important; min-width: 0 !important; min-height: 0 !important;
+        max-width: none !important; flex-direction: column !important; align-items: center !important;
+        justify-content: center !important; padding: 0 .28in !important; text-align: center !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .hero-actions,
+      body.portfolio-pdf-document .portfolio-pdf-section .page-actions {
+        display: flex !important; flex-wrap: wrap !important; justify-content: center !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .button {
+        display: inline-flex !important; color: #fff !important; background: #252a30 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .button-outline {
+        color: #252a30 !important; background: #fff !important; border-color: #252a30 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section h1,
+      body.portfolio-pdf-document .portfolio-pdf-section h2,
+      body.portfolio-pdf-document .portfolio-pdf-section h3 {
+        color: #1e242b !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section p,
+      body.portfolio-pdf-document .portfolio-pdf-section li {
+        color: #4a5058 !important; line-height: 1.4 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .about-page-hero {
+        background: #fff !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .about-page-grid {
+        display: grid !important; grid-template-columns: 55% 40% !important;
+        align-items: center !important; gap: 5% !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .about-profile-photo {
+        width: 100% !important; max-width: 5.8in !important; max-height: 7in !important;
+        aspect-ratio: 4 / 4.2 !important; border-radius: 12px !important;
+        object-fit: cover !important; box-shadow: 0 10px 30px rgba(0, 0, 0, .08) !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .qualification-page-section {
+        background: #f4f5f7 !important; justify-content: center !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .qualification-page-inner {
+        width: 100% !important; max-width: 10.8in !important; margin: 0 auto !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .qualification-page-section .education-list {
+        gap: .17in !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .qualification-page-section .education-item {
+        align-items: flex-start !important; gap: .2in !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .qualification-page-section .education-year {
+        color: #1e242b !important; background: #DCDFE4 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .content-grid,
+      body.portfolio-pdf-document .portfolio-pdf-section .timeline {
+        display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        align-items: stretch !important; gap: .12in !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .info-card,
+      body.portfolio-pdf-document .portfolio-pdf-section .timeline-card,
+      body.portfolio-pdf-document .portfolio-pdf-section .skill-card,
+      body.portfolio-pdf-document .portfolio-pdf-section .finance-card,
+      body.portfolio-pdf-document .portfolio-pdf-section .contact-card {
+        min-width: 0 !important; padding: .14in !important; border-radius: 6px !important;
+        break-inside: avoid !important; page-break-inside: avoid !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .timeline::before,
+      body.portfolio-pdf-document .portfolio-pdf-section .timeline-card::before {
+        display: none !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .skills-grid,
+      body.portfolio-pdf-document .portfolio-pdf-section .finance-grid,
+      body.portfolio-pdf-document .portfolio-pdf-section .contact-cards {
+        display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        gap: .1in !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .certificate-page-grid {
+        display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        align-content: center !important; align-items: stretch !important; gap: .12in !important;
+        max-height: 100% !important; overflow: hidden !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .certificate-page-card {
+        min-width: 0 !important; padding: .08in !important; border: .5pt solid #c8ccd2 !important;
+        border-radius: 4px !important; background: #fff !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .certificate-image-wrap {
+        height: 1.45in !important; margin-bottom: .04in !important; background: #fff !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .certificate-image-wrap img {
+        width: 100% !important; height: 100% !important; max-height: 1.45in !important;
+        object-fit: contain !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .certificate-page-card h2 {
+        margin-bottom: .03in !important; font-size: 8.5pt !important; line-height: 1.2 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .certificate-page-card p {
+        margin-top: .02in !important; font-size: 7pt !important; line-height: 1.25 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .certificate-page-card .cert-type {
+        font-size: 6.5pt !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .certifications-page-hero h1 {
+        margin-bottom: .04in !important; font-size: 20pt !important; line-height: 1.15 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .certifications-page-hero .page-hero-copy {
+        font-size: 8pt !important; line-height: 1.25 !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .employer-mark,
+      body.portfolio-pdf-document .portfolio-pdf-section .workplace-logo img {
+        object-fit: contain !important; background: #fff !important;
+      }
+      body.portfolio-pdf-document .portfolio-pdf-section .reveal {
+        opacity: 1 !important; transform: none !important;
+      }
     }

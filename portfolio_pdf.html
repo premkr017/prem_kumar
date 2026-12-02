@@ -11,9 +11,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="style.css">
+  <style>
+    @page {
+      size: 16in 9in;
+      margin: 0;
+    }
+  </style>
   <script src="script.js" defer></script>
 </head>
-<body>
+<body class="portfolio-pdf-document">
   <header class="topbar">
     <nav class="nav wrap" aria-label="Main navigation">
       <a class="brand" href="index.html" aria-label="Prem Kumar home"><span class="brand-mark">PK</span><span>Prem Kumar</span></a>
@@ -99,6 +105,9 @@
       </div>
       <img class="about-profile-photo" src="photo.png" alt="Portrait of Prem Kumar" width="1165" height="1350">
     </div></section>
+      </section>
+      <section class="portfolio-pdf-section portfolio-pdf-section--continuation" id="portfolio-pdf-about-background" aria-labelledby="portfolio-pdf-about-background-heading">
+    <header class="portfolio-pdf-section-heading"><span>02</span><h2 id="portfolio-pdf-about-background-heading">About - Background</h2></header>
     <section class="section section-soft page-content about-page-details"><div class="wrap content-grid">
       <article class="info-card reveal"><h2>My background</h2>
         <div class="workplace-logos" aria-label="Workplaces">
@@ -115,6 +124,11 @@
         <li>A steady learning habit across IT support, web development, banking, and business topics.</li>
         <li>Typing: English 30 WPM and Hindi 25 WPM.</li>
       </ul></article>
+    </div></section>
+      </section>
+      <section class="portfolio-pdf-section portfolio-pdf-section--continuation" id="portfolio-pdf-about-overview" aria-labelledby="portfolio-pdf-about-overview-heading">
+    <header class="portfolio-pdf-section-heading"><span>02</span><h2 id="portfolio-pdf-about-overview-heading">About - Overview</h2></header>
+    <section class="section section-soft page-content about-page-details"><div class="wrap content-grid">
       <article class="info-card reveal"><h2>At a glance</h2><ul class="detail-list">
         <li><strong>Current role:</strong> Apprentice, Central Bank of India.</li>
         <li><strong>Experience:</strong> Five years at MIIT Cyber Cafe in computer operations.</li>
@@ -177,26 +191,31 @@
             </div>
           </article>
         </div>
-        <div class="content-grid qualification-extra-grid">
-        <article class="info-card reveal"><h2>Computer and vocational training</h2>
-          <p><strong>ADCA (Advance Diploma in Computer Application)</strong></p>
-          <ul class="detail-list">
-            <li><strong>Institute / Board:</strong> Institute of Computer Studies (A Unit of Institute of Computer and Management Studies Pvt. Ltd.).</li>
-            <li><strong>Study Center:</strong> RIIT Computer Education Centre, Ramgarhwa, East Champaran.</li>
-            <li><strong>Passing Year:</strong> 2022.</li>
-            <li><strong>Certificate Issue Date:</strong> 01-03-2022.</li>
-            <li><strong>Medium of Language:</strong> English (course and certificate).</li>
-            <li><strong>ADCA result:</strong> 83.75%, Grade A.</li>
-            <li><strong>Kushal Yuva Program (KYP):</strong> Completed.</li>
-          </ul>
-        </article>
-        <article class="info-card reveal"><h2>Continuing learning</h2>
-          <p>Additional learning includes introductory programming, IT and cybersecurity, finance and banking simulations, digital marketing, and business topics. These courses and simulations represent learning and practice, not professional employment in those specialist areas.</p>
-          <div class="page-actions"><a class="button button-small" href="technical_skills.html">Technical skills</a><a class="button button-outline button-small" href="finance.html">Finance learning</a></div>
-        </article>
-      </div>
       </div>
     </section>
+      </section>
+      <section class="portfolio-pdf-section portfolio-pdf-section--continuation" id="portfolio-pdf-qualification-training" aria-labelledby="portfolio-pdf-qualification-training-heading">
+        <header class="portfolio-pdf-section-heading"><span>03</span><h2 id="portfolio-pdf-qualification-training-heading">Qualification - Training</h2></header>
+        <section class="section section-soft page-content">
+          <div class="wrap content-grid qualification-extra-grid">
+            <article class="info-card reveal"><h2>Computer and vocational training</h2>
+              <p><strong>ADCA (Advance Diploma in Computer Application)</strong></p>
+              <ul class="detail-list">
+                <li><strong>Institute / Board:</strong> Institute of Computer Studies (A Unit of Institute of Computer and Management Studies Pvt. Ltd.).</li>
+                <li><strong>Study Center:</strong> RIIT Computer Education Centre, Ramgarhwa, East Champaran.</li>
+                <li><strong>Passing Year:</strong> 2022.</li>
+                <li><strong>Certificate Issue Date:</strong> 01-03-2022.</li>
+                <li><strong>Medium of Language:</strong> English (course and certificate).</li>
+                <li><strong>ADCA result:</strong> 83.75%, Grade A.</li>
+                <li><strong>Kushal Yuva Program (KYP):</strong> Completed.</li>
+              </ul>
+            </article>
+            <article class="info-card reveal"><h2>Continuing learning</h2>
+              <p>Additional learning includes introductory programming, IT and cybersecurity, finance and banking simulations, digital marketing, and business topics. These courses and simulations represent learning and practice, not professional employment in those specialist areas.</p>
+              <div class="page-actions"><a class="button button-small" href="technical_skills.html">Technical skills</a><a class="button button-outline button-small" href="finance.html">Finance learning</a></div>
+            </article>
+          </div>
+        </section>
       </section>
       <section class="portfolio-pdf-section portfolio-pdf-section--page-break" id="portfolio-pdf-roles-and-responsibilities" aria-labelledby="portfolio-pdf-roles-and-responsibilities-heading">
         <header class="portfolio-pdf-section-heading"><span>04</span><h2 id="portfolio-pdf-roles-and-responsibilities-heading">Roles &amp; Responsibilities</h2></header>
@@ -317,139 +336,167 @@
           <p class="page-hero-copy">Certificates and simulations represent targeted study and practice. The photos below are the certificate images provided with this portfolio.</p>
         </div>
       </section>
-      <section class="section section-soft page-content">
-        <div class="wrap certificate-page-grid">
-          <article class="certificate-page-card">
+        <section class="section section-soft page-content">
+          <div class="wrap certificate-page-grid certificate-slide-grid">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="DELOITTE%20data%20analytics%20job%20simulation.jpg" alt="Deloitte Data Analytics Job Simulation certificate"></div>
             <span class="cert-type">Data Analytics · Forage</span><h2>Deloitte – Data Analytics Job Simulation</h2>
             <p><strong>Issued by:</strong> Deloitte · Forage</p><p><strong>Date:</strong> July 2026</p>
             <p><strong>Skills:</strong> Data Analysis, Forensic Technology</p>
             <p><strong>Takeaway:</strong> Practiced data-analysis and forensic-technology concepts in a simulation.</p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="Deloitte%20%E2%80%93Technology%20Job%20Simulation.jpg" alt="Deloitte Technology Job Simulation certificate"></div>
             <span class="cert-type">Technology · Forage</span><h2>Deloitte – Technology Job Simulation</h2>
             <p><strong>Issued by:</strong> Deloitte · Forage</p><p><strong>Date:</strong> 5 July 2026</p>
             <p><strong>Skills:</strong> Coding, Development</p>
             <p><strong>Takeaway:</strong> Practiced coding and development tasks in a job-simulation setting.</p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="Tata%20%E2%80%93%20Cybersecurity%20Analyst%20Job%20Simulation.jpg" alt="Tata Cybersecurity Analyst Job Simulation certificate"></div>
             <span class="cert-type">Cybersecurity · Forage</span><h2>Tata – Cybersecurity Analyst Job Simulation</h2>
             <p><strong>Issued by:</strong> Tata · Forage</p><p><strong>Date:</strong> 3 July 2026</p>
             <p><strong>Skills:</strong> IAM fundamentals, assessment, solution design, and platform integration.</p>
             <p><strong>Takeaway:</strong> Explored identity and access management concepts in a simulation.</p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="UNLOKING%20AI.jpg" alt="Unlocking AI for Everyone certificate"></div>
             <span class="cert-type">Artificial Intelligence · Beginner</span><h2>Unlocking AI for Everyone (Beginner) – NSQF Level 2</h2>
             <p><strong>Issued by:</strong> Microsoft &amp; NCVET · Skill India</p><p><strong>Date:</strong> 27 February 2026</p>
             <p><strong>Certificate No.:</strong> 2024100205208909-071205</p>
             <p><strong>Takeaway:</strong> Built beginner-level familiarity with AI concepts.</p>
           </article>
-          <article class="certificate-page-card">
+          </div>
+        </section>
+      </section>
+      <section class="portfolio-pdf-section portfolio-pdf-section--continuation" id="portfolio-pdf-certifications-cont-2" aria-labelledby="portfolio-pdf-certifications-cont-2-heading">
+        <header class="portfolio-pdf-section-heading"><span>08</span><h2 id="portfolio-pdf-certifications-cont-2-heading">Certifications - Continued</h2></header>
+        <section class="section section-soft page-content">
+          <div class="wrap certificate-page-grid certificate-slide-grid">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="Claude%20Platform%20101.jpg" alt="Claude Platform 101 certificate"></div>
             <span class="cert-type">Artificial Intelligence</span><h2>Claude Platform 101</h2>
             <p><strong>Issued by:</strong> Anthropic</p><p><strong>Date:</strong> Not provided</p>
             <p><strong>Takeaway:</strong> Introductory orientation to the Claude platform.</p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="Create%20Your%20First%20Python%20Program%20From%20UST.jpg" alt="Create Your First Python Program certificate from UST"></div>
             <span class="cert-type">Programming · Coursera</span><h2>Create Your First Python Program</h2>
             <p><strong>Issued by:</strong> UST · Coursera</p><p><strong>Date:</strong> July 2026</p>
             <p><strong>Takeaway:</strong> Wrote a first Python program and practiced programming fundamentals.</p>
             <p><a href="https://coursera.org/verify/H1WDZNZ1CJFO" target="_blank" rel="noopener noreferrer">Verify certificate</a></p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="CYBER%20SECURITY.jpg" alt="Cybersecurity 10-hour certificate"></div>
             <span class="cert-type">Cybersecurity · Skill India Digital Hub</span><h2>Cybersecurity (10 Hours)</h2>
             <p><strong>Issued by:</strong> Tech Mahindra Foundation · Skill India Digital Hub</p><p><strong>Date:</strong> July 2026</p>
             <p><strong>Takeaway:</strong> Completed a 10-hour introduction to cybersecurity topics.</p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="INFORMATION%20SECURITY%20ANALYST.jpg" alt="Information Security Analyst certificate"></div>
             <span class="cert-type">Information Security · Skill India Digital Hub</span><h2>Information Security Analyst</h2>
             <p><strong>Issued by:</strong> NASSCOM (IT-ITeS SSC) · Skill India Digital Hub</p><p><strong>Date:</strong> July 2026</p>
             <p><strong>Takeaway:</strong> Covered foundational information-security concepts for analyst work.</p>
           </article>
-          <article class="certificate-page-card">
+          </div>
+        </section>
+      </section>
+      <section class="portfolio-pdf-section portfolio-pdf-section--continuation" id="portfolio-pdf-certifications-cont-3" aria-labelledby="portfolio-pdf-certifications-cont-3-heading">
+        <header class="portfolio-pdf-section-heading"><span>08</span><h2 id="portfolio-pdf-certifications-cont-3-heading">Certifications - Continued</h2></header>
+        <section class="section section-soft page-content">
+          <div class="wrap certificate-page-grid certificate-slide-grid">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="NETWORK%20SECURITY%20ENGINEER.jpg" alt="Network Security Engineer certificate"></div>
             <span class="cert-type">Network Security · Skill India Digital Hub</span><h2>Network Security Engineer</h2>
             <p><strong>Issued by:</strong> NASSCOM (IT-ITeS SSC) · Skill India Digital Hub</p><p><strong>Date:</strong> July 2026</p>
             <p><strong>Takeaway:</strong> Covered foundational network-security concepts.</p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="IT%20FORENSIC%20ANALYTS.jpg" alt="IT Forensic Analyst certificate"></div>
             <span class="cert-type">Digital Forensics · Skill India Digital Hub</span><h2>IT Forensic Analyst</h2>
             <p><strong>Issued by:</strong> NASSCOM (IT-ITeS SSC) · Skill India Digital Hub</p><p><strong>Date:</strong> July 2026</p>
             <p><strong>Takeaway:</strong> Introduced IT forensic-analysis concepts and terminology.</p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="IOT%20SECURITY%20ANALYST.jpg" alt="IoT Security Analyst certificate"></div>
             <span class="cert-type">IoT Security · Skill India Digital Hub</span><h2>IoT Security Analyst</h2>
             <p><strong>Issued by:</strong> NASSCOM (IT-ITeS SSC) · Skill India Digital Hub</p><p><strong>Date:</strong> July 2026</p>
             <p><strong>Takeaway:</strong> Covered foundational security considerations for connected devices.</p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="SQL%20%28Basic%29%20Certificate%20of%20Accomplishment.jpg" alt="HackerRank SQL Basic Certificate of Accomplishment"></div>
             <span class="cert-type">Programming · HackerRank</span><h2>SQL (Basic) Certificate of Accomplishment</h2>
             <p><strong>Issued by:</strong> HackerRank</p><p><strong>Date:</strong> 30 November 2026</p>
             <p><strong>Credential ID:</strong> 9234E3F73B6F</p>
             <p><strong>Takeaway:</strong> Demonstrates foundational SQL knowledge at the Basic level.</p>
           </article>
-          <article class="certificate-page-card">
+          </div>
+        </section>
+      </section>
+      <section class="portfolio-pdf-section portfolio-pdf-section--continuation" id="portfolio-pdf-certifications-cont-4" aria-labelledby="portfolio-pdf-certifications-cont-4-heading">
+        <header class="portfolio-pdf-section-heading"><span>08</span><h2 id="portfolio-pdf-certifications-cont-4-heading">Certifications - Continued</h2></header>
+        <section class="section section-soft page-content">
+          <div class="wrap certificate-page-grid certificate-slide-grid">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="java.jpg" alt="Java certificate image"></div>
             <span class="cert-type">Programming</span><h2>Java Certification</h2>
             <p><strong>Issuer and date:</strong> See the certificate image.</p>
             <p><strong>Takeaway:</strong> Java is also listed as a Basic skill.</p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="Google%20Ads%20for%20Beginners.jpg" alt="Google Ads for Beginners certificate"></div>
             <span class="cert-type">Digital Marketing · Coursera</span><h2>Google Ads for Beginners</h2>
             <p><strong>Issued by:</strong> Coursera</p><p><strong>Date:</strong> 3 July 2026</p>
             <p><strong>Takeaway:</strong> Learned introductory Google Ads concepts.</p>
             <p><a href="https://coursera.org/verify/WFTT651QDW0D" target="_blank" rel="noopener noreferrer">Verify certificate</a></p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="Search%20Engine%20Optimization%20(SEO)%20with.jpg" alt="Search Engine Optimization with Squarespace certificate"></div>
             <span class="cert-type">Search Engine Optimization · Coursera</span><h2>Search Engine Optimization (SEO) with Squarespace</h2>
             <p><strong>Issued by:</strong> Coursera</p><p><strong>Date:</strong> July 2026</p>
             <p><strong>Takeaway:</strong> Practiced foundational SEO concepts in a Squarespace context.</p>
             <p><a href="https://coursera.org/verify/RZ6BT6M354SL" target="_blank" rel="noopener noreferrer">Verify certificate</a></p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="BANK%20OF%20AMERIKA.jpg" alt="Bank of America Investment Banking Job Simulation certificate"></div>
             <span class="cert-type">Banking · Forage</span><h2>Investment Banking Job Simulation</h2>
             <p><strong>Issued by:</strong> Bank of America · Forage</p><p><strong>Date:</strong> Not provided</p>
             <p><strong>Takeaway:</strong> Gained simulation-based exposure to investment-banking workflows.</p>
           </article>
-          <article class="certificate-page-card">
+          </div>
+        </section>
+      </section>
+      <section class="portfolio-pdf-section portfolio-pdf-section--continuation" id="portfolio-pdf-certifications-cont-5" aria-labelledby="portfolio-pdf-certifications-cont-5-heading">
+        <header class="portfolio-pdf-section-heading"><span>08</span><h2 id="portfolio-pdf-certifications-cont-5-heading">Certifications - Continued</h2></header>
+        <section class="section section-soft page-content">
+          <div class="wrap certificate-page-grid certificate-slide-grid">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="PNC%20BANK.jpg" alt="PNC Financial Services and Banking Job Simulation certificate"></div>
             <span class="cert-type">Banking · Forage</span><h2>Financial Services &amp; Banking Job Simulation</h2>
             <p><strong>Issued by:</strong> PNC Bank · Forage</p><p><strong>Date:</strong> Not provided</p>
             <p><strong>Takeaway:</strong> Gained simulation-based exposure to banking and financial-services workflows.</p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="Investment%20Risk%20Management.jpg" alt="Investment Risk Management Coursera certificate"></div>
             <span class="cert-type">Finance · Coursera</span><h2>Investment Risk Management</h2>
             <p><strong>Issued by:</strong> Coursera</p><p><strong>Date:</strong> 3 July 2026</p>
             <p><strong>Takeaway:</strong> Built foundational awareness of investment-risk concepts.</p>
             <p><a href="https://coursera.org/verify/XNW6SD4PWFGR" target="_blank" rel="noopener noreferrer">Verify certificate</a></p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="BUSSINESS%20ANAYLYS%20process%20management.jpg" alt="Business Analysis and Process Management certificate"></div>
             <span class="cert-type">Business · Coursera</span><h2>Business Analysis &amp; Process Management</h2>
             <p><strong>Issued by:</strong> Coursera</p><p><strong>Date:</strong> Not provided</p>
             <p><strong>Takeaway:</strong> Learned to examine business processes and process-management considerations.</p>
           </article>
-          <article class="certificate-page-card">
+<article class="certificate-page-card">
             <div class="certificate-image-wrap"><img src="Introduction%20to%20CRM%20with%20HubSpot.jpg" alt="Introduction to CRM with HubSpot certificate"></div>
             <span class="cert-type">Business · Coursera</span><h2>Introduction to CRM with HubSpot</h2>
             <p><strong>Issued by:</strong> Coursera</p><p><strong>Date:</strong> Not provided</p>
             <p><strong>Takeaway:</strong> Learned introductory customer-relationship-management concepts with HubSpot.</p>
           </article>
-        </div>
-      </section>
+          </div>
+        </section>
       </section>
       <section class="portfolio-pdf-section portfolio-pdf-section--page-break" id="portfolio-pdf-contact" aria-labelledby="portfolio-pdf-contact-heading">
         <header class="portfolio-pdf-section-heading"><span>09</span><h2 id="portfolio-pdf-contact-heading">Contact</h2></header>
