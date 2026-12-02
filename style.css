@@ -901,15 +901,15 @@
     .contact-slide::before,
     .contact-slide::after {
       position: absolute; z-index: -1; width: 44vw; height: 38vw; border-radius: 50%;
-      content: ""; pointer-events: none; filter: blur(26px);
+      content: ""; pointer-events: none;
     }
     .contact-slide::before {
-      top: -19vw; right: -14vw;
-      background: radial-gradient(ellipse, rgba(43, 125, 233, .22), rgba(27, 154, 170, .08) 45%, transparent 72%);
+      top: 0; right: 0;
+      background: radial-gradient(ellipse at top right, rgba(43, 125, 233, .22), rgba(27, 154, 170, .08) 45%, transparent 72%);
     }
     .contact-slide::after {
-      bottom: -23vw; left: -18vw;
-      background: radial-gradient(ellipse, rgba(27, 154, 170, .2), rgba(43, 125, 233, .08) 48%, transparent 74%);
+      bottom: 0; left: 0;
+      background: radial-gradient(ellipse at bottom left, rgba(27, 154, 170, .2), rgba(43, 125, 233, .08) 48%, transparent 74%);
     }
     .contact-banner {
       width: 100%; box-sizing: border-box; margin-bottom: 45px; padding: 45px 35px;
