@@ -685,3 +685,127 @@
       .home-hero .hero-copy { font-size: .85rem; }
       .home-hero .hero-actions .button { padding-inline: 28px; }
     }
+
+    .about-page-hero {
+      width: 100%; min-height: 100vh; padding: 80px 10%; background: #FFFFFF;
+    }
+    .about-page-hero .about-page-grid {
+      display: grid; width: 100%; max-width: none; grid-template-columns: 55% 40%;
+      align-items: center; gap: 5%; margin: 0;
+    }
+    .about-page-copy { min-width: 0; }
+    .about-page-title {
+      position: relative; z-index: 0; max-width: none; margin: 0 0 18px;
+      color: #1E242B; font-family: "Poppins", sans-serif; font-size: 2.5rem;
+      font-weight: 700; line-height: 1.2; letter-spacing: normal;
+    }
+    .about-page-title::before { content: none; }
+    .about-title-word { position: relative; z-index: 1; display: inline-block; }
+    .about-title-word::before {
+      position: absolute; z-index: -1; top: -12px; left: -15px;
+      width: 55px; height: 55px; border-radius: 50%; background: #D8DDF2; content: "";
+    }
+    .about-title-script {
+      display: inline-block; margin-left: 10px; color: #3B496B;
+      font-family: "Caveat", cursive; font-size: 2.8rem; font-weight: 600; letter-spacing: normal;
+    }
+    .about-page-copy .page-hero-copy {
+      position: relative; max-width: none; margin: 0 0 18px; padding-left: 25px;
+      color: #2B303A; font-family: "Poppins", sans-serif; font-size: .98rem; line-height: 1.7;
+    }
+    .about-page-copy .page-hero-copy::before {
+      position: absolute; top: 0; left: 0; color: #1E242B; content: "➤"; font-weight: 700;
+    }
+    .about-page-copy .page-actions { margin-top: 24px; }
+    .about-page-copy a[href^="mailto:"], .about-page-details a[href^="mailto:"] { text-decoration: none; }
+    .about-profile-photo {
+      display: block; width: 100%; max-width: 420px; aspect-ratio: 4 / 4.2;
+      justify-self: end; border-radius: 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+      object-fit: cover; object-position: top center;
+    }
+    .about-page-details .info-card > p {
+      position: relative; margin: 0 0 18px; padding-left: 25px;
+      color: #2B303A; font-size: .98rem; line-height: 1.7;
+    }
+    .about-page-details .info-card > p::before {
+      position: absolute; top: 0; left: 0; color: #1E242B; content: "➤"; font-weight: 700;
+    }
+    .about-page-details .info-card > p:last-child { margin-bottom: 0; }
+    .about-page-details .detail-list { color: #2B303A; font-size: .98rem; line-height: 1.7; }
+    .about-page-details .detail-list li { padding-left: 25px; color: #2B303A; }
+    .about-page-details .detail-list li::before {
+      top: 0; left: 0; width: auto; height: auto; border-radius: 0; background: transparent;
+      color: #1E242B; content: "➤"; font-size: .9rem; font-weight: 700;
+    }
+
+    .qualification-page-section {
+      display: flex; width: 100%; min-height: 100vh; flex-direction: column; justify-content: center;
+      padding: 80px 12%; background-color: #F4F5F7;
+    }
+    .qualification-page-inner { width: 100%; max-width: 1120px; margin: 0 auto; }
+    .qualification-page-heading { margin-bottom: 45px; }
+    .qualification-heading-row { display: flex; align-items: center; gap: 16px; }
+    .qualification-heading-row > i { flex: 0 0 auto; color: #1E242B; font-size: 36px; }
+    .qualification-page-title {
+      position: relative; z-index: 0; margin: 0; color: #1E242B;
+      font-family: "Poppins", sans-serif; font-size: 2.3rem; font-weight: 700;
+      line-height: 1.2; letter-spacing: normal;
+    }
+    .qualification-page-title span { position: relative; z-index: 1; }
+    .qualification-page-title span::before {
+      position: absolute; z-index: -1; top: -10px; left: -14px;
+      width: 52px; height: 52px; border-radius: 50%; background: #D8DDF2; content: "";
+    }
+    .qualification-page-intro {
+      max-width: 850px; margin: 14px 0 0 52px; color: #4A5058; font-size: .9rem; line-height: 1.7;
+    }
+    .qualification-academic-label {
+      margin: 0 0 16px 40px; color: #1E242B; font-family: "Poppins", sans-serif;
+      font-size: 1.1rem; font-weight: 600;
+    }
+    .qualification-page-section .education-list {
+      display: flex; max-width: 850px; flex-direction: column; gap: 32px; margin: 0 0 0 40px;
+    }
+    .qualification-page-section .education-item { display: flex; align-items: center; gap: 30px; }
+    .qualification-page-section .education-year {
+      display: flex; min-width: 105px; align-items: center; justify-content: center;
+      padding: 16px 26px; border-radius: 6px; background-color: #DCDFE4; color: #1E242B;
+      font-size: 1.15rem; font-weight: 700; text-align: center;
+    }
+    .qualification-page-section .education-detail { flex: 1; min-width: 0; padding: 0; border: 0; }
+    .qualification-page-section .education-detail h3 {
+      margin: 0 0 8px; padding-bottom: 8px; border-bottom: 1px solid #C8CCD2;
+      color: #1E242B; font-family: "Poppins", sans-serif; font-size: 1.1rem; font-weight: 700;
+    }
+    .qualification-page-section .education-detail p { margin: 0; color: #4A5058; font-size: .95rem; }
+    .qualification-extra-grid { max-width: 850px; gap: 16px; margin: 32px 0 0 40px; }
+
+    @media (max-width: 768px) {
+      .about-page-hero { padding: 70px 7%; }
+      .about-page-hero .about-page-grid { grid-template-columns: 1fr; gap: 28px; }
+      .about-profile-photo { max-height: 50vh; grid-column: 1; justify-self: center; }
+      .about-page-title { font-size: clamp(2.1rem, 7vw, 2.5rem); }
+      .about-title-script { font-size: 2.5rem; }
+      .qualification-page-section { justify-content: flex-start; padding: 70px 7%; }
+      .qualification-page-heading { margin-bottom: 32px; }
+      .qualification-page-title { font-size: clamp(1.8rem, 7vw, 2.3rem); }
+      .qualification-heading-row > i { font-size: 30px; }
+      .qualification-page-intro { margin-left: 46px; }
+      .qualification-academic-label, .qualification-page-section .education-list,
+      .qualification-extra-grid { margin-left: 0; }
+      .qualification-page-section .education-list { gap: 22px; }
+      .qualification-page-section .education-item { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 14px; }
+      .qualification-page-section .education-year { min-width: 90px; padding: 14px 10px; font-size: 1rem; }
+      .qualification-extra-grid { grid-template-columns: 1fr; margin-top: 30px; }
+    }
+
+    @media print {
+      .print-content .about-profile-photo { width: 100%; max-width: 3.2in; max-height: 3.2in; box-shadow: none; object-fit: contain; }
+      .print-content .qualification-page-section { min-height: 0 !important; padding: 12pt 0 !important; background: #fff !important; }
+      .print-content .qualification-page-inner { max-width: none; }
+      .print-content .qualification-page-heading { margin-bottom: 18pt; }
+      .print-content .qualification-academic-label { margin-left: 0; }
+      .print-content .qualification-page-section .education-list,
+      .print-content .qualification-extra-grid { max-width: none; margin-left: 0; }
+      .print-content .qualification-page-section .education-item { break-inside: avoid; page-break-inside: avoid; }
+    }
