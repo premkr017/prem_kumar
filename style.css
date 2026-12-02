@@ -905,11 +905,15 @@
     }
     .contact-slide::before {
       top: 0; right: 0;
-      background: radial-gradient(ellipse at top right, rgba(43, 125, 233, .22), rgba(27, 154, 170, .08) 45%, transparent 72%);
+      background:
+        radial-gradient(ellipse at top right, rgba(43, 125, 233, .22), rgba(27, 154, 170, .08) 45%, transparent 72%),
+        repeating-radial-gradient(ellipse at top right, transparent 0 22px, rgba(27, 154, 170, .08) 23px 24px, transparent 25px 40px);
     }
     .contact-slide::after {
       bottom: 0; left: 0;
-      background: radial-gradient(ellipse at bottom left, rgba(27, 154, 170, .2), rgba(43, 125, 233, .08) 48%, transparent 74%);
+      background:
+        radial-gradient(ellipse at bottom left, rgba(27, 154, 170, .2), rgba(43, 125, 233, .08) 48%, transparent 74%),
+        repeating-radial-gradient(ellipse at bottom left, transparent 0 24px, rgba(43, 125, 233, .08) 25px 26px, transparent 27px 43px);
     }
     .contact-banner {
       width: 100%; box-sizing: border-box; margin-bottom: 45px; padding: 45px 35px;
