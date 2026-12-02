@@ -582,8 +582,8 @@
       .print-content .certificate-page-card, .print-content .cert-card, .print-content .education-item, .print-content .role-card {
         break-inside: avoid; page-break-inside: avoid;
       }
-      .print-content .page-hero h1 { margin-bottom: 5pt; font-size: 22pt !important; line-height: 1.15; }
-      .print-content .page-hero-copy { font-size: 9pt; line-height: 1.4; }
+      .print-content .certifications-page-hero h1 { margin-bottom: 5pt; font-size: 22pt !important; line-height: 1.15; }
+      .print-content .certifications-page-hero .page-hero-copy { font-size: 9pt; line-height: 1.4; }
       .print-content .certificate-page-grid { gap: 8pt !important; align-items: start; }
       .print-content .certificate-page-card {
         padding: 8pt; border: .5pt solid #bbb; border-radius: 0;
