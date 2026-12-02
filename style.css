@@ -582,8 +582,21 @@
       .print-content .certificate-page-card, .print-content .cert-card, .print-content .education-item, .print-content .role-card {
         break-inside: avoid; page-break-inside: avoid;
       }
-      .print-content .certificate-image-wrap { height: 2.8in; }
-      .print-content .certificate-image-wrap img { max-height: 2.8in; object-fit: contain; }
+      .print-content .page-hero h1 { margin-bottom: 5pt; font-size: 22pt !important; line-height: 1.15; }
+      .print-content .page-hero-copy { font-size: 9pt; line-height: 1.4; }
+      .print-content .certificate-page-grid { gap: 8pt !important; align-items: start; }
+      .print-content .certificate-page-card {
+        padding: 8pt; border: .5pt solid #bbb; border-radius: 0;
+        background: #fff; break-inside: avoid !important; page-break-inside: avoid !important;
+      }
+      .print-content .certificate-image-wrap {
+        height: 2.2in !important; margin-bottom: 6pt; border-radius: 0; background: #fff;
+        break-inside: avoid; page-break-inside: avoid;
+      }
+      .print-content .certificate-image-wrap img { width: 100%; height: 100%; max-height: 2.2in !important; object-fit: contain; }
+      .print-content .certificate-page-card .cert-type { font-size: 7.5pt; }
+      .print-content .certificate-page-card h2 { margin-bottom: 4pt; font-size: 10pt; line-height: 1.25; }
+      .print-content .certificate-page-card p { margin-top: 3pt; font-size: 8pt; line-height: 1.35; }
       .print-content .reveal { opacity: 1 !important; transform: none !important; }
       .print-content a { text-decoration: none; }
       .print-content .hero-actions, .print-content .page-actions, .print-content .filter-button { display: none !important; }
