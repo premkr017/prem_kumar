@@ -229,7 +229,7 @@
     .reveal { opacity: 0; transform: translateY(16px); transition: opacity .55s ease, transform .55s ease; }
     .reveal.visible { opacity: 1; transform: translateY(0); }
 
-    @media (max-width: 1100px) {
+    @media (max-width: 1250px) {
       .nav-links {
         position: absolute; top: 65px; left: 0; right: 0; display: none; align-items: stretch;
         gap: 0; padding: 8px 18px 15px; border-bottom: 1px solid var(--border); background: var(--page);
@@ -400,7 +400,7 @@
     .education-section .section-heading { margin-bottom: 30px; }
     .education-list { display: grid; max-width: 850px; gap: 16px; margin: 0 auto; }
     .education-item { display: flex; align-items: center; gap: 24px; }
-    .education-year { display: grid; min-width: 120px; min-height: 58px; place-items: center; padding: 14px 24px; border-radius: 8px; background: #dc dfe4; background: #dcdfe4; color: #1e242b; font-size: .95rem; font-weight: 700; text-align: center; }
+    .education-year { display: grid; min-width: 120px; min-height: 58px; place-items: center; padding: 14px 24px; border-radius: 8px; background: #dcdfe4; color: #1e242b; font-size: .95rem; font-weight: 700; text-align: center; }
     .education-detail { flex: 1; min-width: 0; padding: 4px 0 9px; border-bottom: 1px solid #ccc; }
     .education-detail h3 { margin: 0 0 2px; font-size: 1rem; font-weight: 600; }
     .education-detail p { margin: 0; color: #5a626a; font-size: .9rem; }
