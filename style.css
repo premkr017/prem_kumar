@@ -809,3 +809,45 @@
       .print-content .qualification-extra-grid { max-width: none; margin-left: 0; }
       .print-content .qualification-page-section .education-item { break-inside: avoid; page-break-inside: avoid; }
     }
+
+    .portfolio-pdf-cover { padding: 52px 0 36px; background: linear-gradient(110deg, #f4f6f8, #fff 70%); }
+    .portfolio-pdf-cover h1 { margin-bottom: 12px; }
+    .portfolio-pdf-cover .page-hero-copy { max-width: 760px; }
+    .portfolio-pdf-toc { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 24px; }
+    .portfolio-pdf-toc a { padding: 11px 14px; border: 1px solid var(--border); border-radius: 4px; background: var(--surface); color: var(--text); font-size: 12px; }
+    .portfolio-pdf-toc a:hover { border-color: var(--blue); color: var(--blue); }
+    .portfolio-pdf-section { padding: 42px 0; border-bottom: 1px solid var(--border); }
+    .portfolio-pdf-section-heading {
+      display: flex; width: min(1120px, calc(100% - 48px)); align-items: baseline; gap: 14px;
+      margin: 0 auto 26px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
+    }
+    .portfolio-pdf-section-heading span { color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .12em; }
+    .portfolio-pdf-section-heading h2 { margin: 0; font-size: clamp(22px, 3vw, 30px); letter-spacing: -.03em; }
+    .portfolio-pdf-section .home-pages { min-height: 0; }
+
+    @media (max-width: 768px) {
+      .portfolio-pdf-cover { padding: 38px 0 28px; }
+      .portfolio-pdf-toc { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .portfolio-pdf-section { padding: 30px 0; }
+      .portfolio-pdf-section-heading { width: min(100% - 34px, 520px); margin-bottom: 20px; }
+    }
+    @media (max-width: 420px) {
+      .portfolio-pdf-toc { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .print-content .portfolio-pdf-cover { padding: 8pt 0 12pt !important; background: #fff !important; }
+      .print-content .portfolio-pdf-cover h1 { margin-bottom: 4pt; font-size: 22pt !important; }
+      .print-content .portfolio-pdf-cover .page-hero-copy { font-size: 9pt; }
+      .print-content .portfolio-pdf-toc { display: none !important; }
+      .print-content .portfolio-pdf-section { padding: 0 !important; border: 0 !important; }
+      .print-content .portfolio-pdf-section--page-break { break-before: page; page-break-before: always; }
+      .print-content .portfolio-pdf-section-heading {
+        width: 100% !important; gap: 8pt; margin: 0 0 10pt !important; padding: 0 0 5pt;
+        border-bottom: .5pt solid #bbb;
+      }
+      .print-content .portfolio-pdf-section-heading h2 { margin: 0; font-size: 15pt; }
+      .print-content .home-hero .hero-grid { min-height: 0 !important; grid-template-columns: 30% 1fr !important; align-items: center; }
+      .print-content .home-hero .portrait-wrap { height: 3.2in !important; max-height: 3.2in !important; }
+      .print-content .home-hero .portrait { height: 100% !important; max-height: 3.2in !important; object-fit: contain !important; }
+      .print-content .home-hero .hero-content { min-height: 0 !important; padding: 0 !important; }
+    }
