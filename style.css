@@ -851,3 +851,35 @@
       .print-content .home-hero .portrait { height: 100% !important; max-height: 3.2in !important; object-fit: contain !important; }
       .print-content .home-hero .hero-content { min-height: 0 !important; padding: 0 !important; }
     }
+
+    .education-meta {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px 16px;
+      margin-top: 9px; padding-top: 8px; border-top: 1px solid #dfe2e6;
+    }
+    .qualification-page-section .education-detail .education-meta p {
+      margin: 0; color: #5a626a; font-size: .82rem; line-height: 1.55;
+    }
+    .education-meta strong { color: #1e242b; font-weight: 600; }
+    .employer-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .employer-mark {
+      display: block; width: 60px; height: 60px; flex: 0 0 60px; padding: 4px;
+      border: 1px solid var(--border); border-radius: 8px; background: #fff; object-fit: contain;
+    }
+    .employer-mark-wide { width: 112px; height: 56px; flex-basis: 112px; }
+    .employer-heading h2, .employer-heading h3 { margin: 0 0 4px; }
+    .employer-heading p { margin: 0; color: var(--muted); font-size: .82rem; line-height: 1.55; }
+    .workplace-logos { display: flex; flex-wrap: wrap; gap: 14px 20px; margin: 14px 0 18px; }
+    .workplace-logo { display: flex; align-items: center; gap: 9px; color: var(--muted); font-size: .78rem; font-weight: 600; }
+    .workplace-logo .employer-mark { width: 52px; height: 52px; flex-basis: 52px; }
+    .workplace-logo .employer-mark-wide { width: 104px; height: 52px; flex-basis: 104px; }
+
+    @media (max-width: 600px) {
+      .education-meta { grid-template-columns: 1fr; }
+      .employer-heading { align-items: flex-start; gap: 10px; }
+      .employer-mark-wide { width: 96px; height: 50px; flex-basis: 96px; }
+    }
+    @media print {
+      .print-content .education-meta { break-inside: avoid; page-break-inside: avoid; }
+      .print-content .employer-heading { break-inside: avoid; page-break-inside: avoid; }
+      .print-content .employer-mark { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
